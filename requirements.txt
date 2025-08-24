@@ -1,0 +1,20 @@
+# Core dependencies
+fastapi         # lightweight API server
+uvicorn         # run FastAPI app
+sounddevice     # microphone input/output
+numpy
+
+# Speech
+whispercpp      # wrapper for whisper.cpp (or install whisper.cpp manually)
+pyaudio         # alternative mic input
+
+# LLM integration
+ollama          # if using Ollama locally
+requests        # for making API calls
+
+# Memory / database
+faiss-cpu       # vector DB (for memory retrieval)
+sqlite-utils    # simple local storage
+
+# Utilities
+python-dotenv   # environment variables
